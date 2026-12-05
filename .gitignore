@@ -1,0 +1,139 @@
+
+# ==========================================
+# JAVA / SPRING BOOT - BACKEND
+# ==========================================
+
+# Compilación
+target/
+build/
+out/
+*.class
+*.jar
+*.war
+*.ear
+
+# Gradle
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# Logs
+*.log
+logs/
+spring.log
+
+# Spring Boot
+application-local.properties
+application-local.yml
+application-dev.properties
+application-dev.yml
+application-prod.properties
+application-prod.yml
+
+# ==========================================
+# FRONTEND - NODE / NPM / YARN / PNPM
+# ==========================================
+
+# Dependencias
+node_modules/
+bower_components/
+
+# Builds
+dist/
+build/
+.next/
+.nuxt/
+.output/
+.angular/
+.vite/
+
+# Cache
+.npm/
+.yarn/cache/
+.yarn/unplugged/
+.pnpm-store/
+.parcel-cache/
+.turbo/
+.eslintcache
+.stylelintcache
+
+# Archivos temporales
+*.tsbuildinfo
+coverage/
+.nyc_output/
+
+# ==========================================
+# VARIABLES DE ENTORNO Y SECRETOS
+# ==========================================
+
+.env
+.env.*
+!.env.example
+!.env.template
+
+*.pem
+*.key
+*.p12
+*.jks
+secrets/
+credentials/
+
+# ==========================================
+# IDEs / EDITORES
+# ==========================================
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse / Spring Tool Suite
+.classpath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# ==========================================
+# SISTEMA OPERATIVO
+# ==========================================
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# ==========================================
+# DOCKER
+# ==========================================
+
+docker-compose.override.yml
+
+# ==========================================
+# OTROS
+# ==========================================
+
+*.tmp
+*.bak
+*.swp
+*.orig
+*.rej
+
+node_modules/
+
+node_modules/

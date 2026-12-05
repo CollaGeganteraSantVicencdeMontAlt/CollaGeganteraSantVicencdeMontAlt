@@ -1,0 +1,21 @@
+
+{
+  "name": "web-colla-gegantera-sant-vicenc",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "backend": "cd backend && mvnw.cmd spring-boot:run",
+    "dev:all": "concurrently -k -n FRONTEND,BACKEND -c blue,green \"npm:dev\" \"npm:backend\""
+  },
+  "dependencies": {
+    "next": "^15.5.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  }
+}
